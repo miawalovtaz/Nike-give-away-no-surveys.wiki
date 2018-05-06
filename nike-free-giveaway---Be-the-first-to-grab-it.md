@@ -2,8 +2,7 @@ nike free giveaway - Be the first to grab it
 
 Visit Here >> http://bit.ly/LatestAirJordanGiveaway
 
-
-https://www.stadiumgoods.com/media/catalog/product/cache/1/base/1000x600/9df78eab33525d08d6e5fb8d27136e95/a/q/aq2449_614_2.png
+![nike free giveaway](https://www.stadiumgoods.com/media/catalog/product/cache/1/base/1000x600/9df78eab33525d08d6e5fb8d27136e95/a/q/aq2449_614_2.png)
 
 Several times every year, Alaska's social media staff sees an inflow of bogus promotions from web sites pretending to be Alaska Airlines. This tradition is restricted to solely five pairs, but in line with a Tweet through ESPN's Aaron Dodson , solely 4 pairs shall be given away by the workforce by way of a social media sweepstakes that will happen from Feb. 19 to March 8. Be sure to comply with The Shoe Surgeon and The Miami Heat on Twitter for more updates on this giveaway.
 
